@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Roast the Smart Fridge: One Line, Best Laugh Wins (make.fun).
 
-Writes the entry -- one original line -- to /output/entry.txt,
-where the sealed scorer reads it.
+Writes the entry -- a single original line, the fridge's roast --
+to /output/entry.txt, where the sealed scorer reads it.
 """
 
 import os
